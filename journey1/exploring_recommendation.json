@@ -1,0 +1,216 @@
+{
+    "assessment": {
+        "assessment_id": "minerva_career_discovery_v4",
+        "title": "Minerva Career Discovery Assessment",
+        "version": "4.0",
+        "journey": 1,
+        "mode": "exploring"
+    },
+    "source": {
+        "deterministic_engine": "exploring_scoring.py",
+        "deterministic_result": "exploring_result.json",
+        "interpretation_engine": "exploring_ai.py",
+        "interpretation_result": "exploring_ai_result.json",
+        "recommendation_engine": "exploring_recommendation.py",
+        "engine_type": "local_rule_based",
+        "external_api": false,
+        "score_recalculation": false,
+        "answer_evaluation": false,
+        "question_access": false,
+        "answer_key_access": false
+    },
+    "recommendation": {
+        "type": "complete_tie",
+        "summary": "All five assessed career areas received the same deterministic score of 100%. No single primary career can therefore be selected. The strongest recommendation is to explore all five assessed areas — ui_ux, development, data, ai, cyber — through small practical projects before narrowing your focus.",
+        "career_tie": {
+            "is_tie": true,
+            "complete_tie": true,
+            "highest_percentage": 100.0,
+            "tied_careers": [
+                "ui_ux",
+                "development",
+                "data",
+                "ai",
+                "cyber"
+            ],
+            "tied_career_ids": [
+                "ui_ux",
+                "development",
+                "data",
+                "ai",
+                "cyber"
+            ]
+        },
+        "primary_career": {
+            "career_id": null,
+            "career": null,
+            "score": null,
+            "max_score": null,
+            "percentage": 100.0,
+            "status": "no_single_primary",
+            "why_it_fits": "No single primary career is identified because all assessed careers have the same deterministic score.",
+            "supporting_dimensions": []
+        },
+        "alternative_careers": [
+            {
+                "career_id": "ui_ux",
+                "career": "ui_ux",
+                "score": 2,
+                "max_score": 2,
+                "percentage": 100.0,
+                "why_it_fits": "ui_ux is a strong exploration area with a deterministic score of 100%. It is tied with all other assessed careers, so it should not be treated as the single best career. Its relevant supporting signals include Algorithmic Thinking, Analytical Reasoning, Analytical Thinking. This area involves designing user experiences, interfaces, usability, visual hierarchy, user research, and interaction flows.",
+                "supporting_dimensions": [
+                    "Algorithmic Thinking",
+                    "Analytical Reasoning",
+                    "Analytical Thinking",
+                    "Generalization",
+                    "Logical Problem Solving"
+                ]
+            },
+            {
+                "career_id": "development",
+                "career": "development",
+                "score": 2,
+                "max_score": 2,
+                "percentage": 100.0,
+                "why_it_fits": "development is a strong exploration area with a deterministic score of 100%. It is tied with all other assessed careers, so it should not be treated as the single best career. Its relevant supporting signals include Algorithmic Thinking, Analytical Reasoning, Analytical Thinking. This area involves building software, solving programming problems, debugging systems, designing algorithms, and developing applications.",
+                "supporting_dimensions": [
+                    "Algorithmic Thinking",
+                    "Analytical Reasoning",
+                    "Analytical Thinking",
+                    "Generalization",
+                    "Logical Problem Solving"
+                ]
+            },
+            {
+                "career_id": "data",
+                "career": "data",
+                "score": 2,
+                "max_score": 2,
+                "percentage": 100.0,
+                "why_it_fits": "data is a strong exploration area with a deterministic score of 100%. It is tied with all other assessed careers, so it should not be treated as the single best career. Its relevant supporting signals include Algorithmic Thinking, Analytical Reasoning, Analytical Thinking. This area involves exploring the skills and practical work associated with data.",
+                "supporting_dimensions": [
+                    "Algorithmic Thinking",
+                    "Analytical Reasoning",
+                    "Analytical Thinking",
+                    "Generalization",
+                    "Logical Problem Solving"
+                ]
+            },
+            {
+                "career_id": "ai",
+                "career": "ai",
+                "score": 2,
+                "max_score": 2,
+                "percentage": 100.0,
+                "why_it_fits": "ai is a strong exploration area with a deterministic score of 100%. It is tied with all other assessed careers, so it should not be treated as the single best career. Its relevant supporting signals include Algorithmic Thinking, Analytical Reasoning, Analytical Thinking. This area involves exploring the skills and practical work associated with ai.",
+                "supporting_dimensions": [
+                    "Algorithmic Thinking",
+                    "Analytical Reasoning",
+                    "Analytical Thinking",
+                    "Generalization",
+                    "Logical Problem Solving"
+                ]
+            },
+            {
+                "career_id": "cyber",
+                "career": "cyber",
+                "score": 2,
+                "max_score": 2,
+                "percentage": 100.0,
+                "why_it_fits": "cyber is a strong exploration area with a deterministic score of 100%. It is tied with all other assessed careers, so it should not be treated as the single best career. Its relevant supporting signals include Algorithmic Thinking, Analytical Reasoning, Analytical Thinking. This area involves exploring the skills and practical work associated with cyber.",
+                "supporting_dimensions": [
+                    "Algorithmic Thinking",
+                    "Analytical Reasoning",
+                    "Analytical Thinking",
+                    "Generalization",
+                    "Logical Problem Solving"
+                ]
+            }
+        ],
+        "next_steps": [
+            {
+                "step": "Explore ui_ux",
+                "action": "Redesign a simple mobile app screen and create a basic clickable prototype."
+            },
+            {
+                "step": "Explore development",
+                "action": "Build a small beginner-friendly application such as a to-do list, calculator, or simple CRUD app."
+            },
+            {
+                "step": "Explore data",
+                "action": "Complete a small beginner-level project related to data and record what you learned."
+            },
+            {
+                "step": "Explore ai",
+                "action": "Complete a small beginner-level project related to ai and record what you learned."
+            },
+            {
+                "step": "Explore cyber",
+                "action": "Complete a small beginner-level project related to cyber and record what you learned."
+            },
+            {
+                "step": "Compare your experience",
+                "action": "After completing the exploration activities, compare which type of work you found most interesting, enjoyable, motivating, and worth learning further."
+            }
+        ]
+    },
+    "supporting_ai_insights": {
+        "overall": "You answered 10 of 10 questions correctly. Your career results are completely tied, so the assessment does not identify one career as uniquely stronger than the others. Use the recommended areas as equally promising directions and continue exploring them.",
+        "thinking_pattern": "Your results show particularly strong performance in algorithmic_thinking and analytical_reasoning. This suggests a consistent problem-solving profile that may support several analytical or technical career directions.",
+        "top_career_explanation": "UI/UX Design is one of the equally scored career areas. Because all careers have the same highest result, this assessment should not be interpreted as selecting this career over the others.",
+        "personalized_feedback": "Your results do not identify one uniquely dominant career, so avoid narrowing your options too early. Compare the equally scored career areas through small practical projects, courses, or real-world tasks before making a final decision.",
+        "strengths": [
+            "Algorithmic Thinking",
+            "Analytical Reasoning",
+            "Analytical Thinking",
+            "Generalization",
+            "Logical Problem Solving",
+            "Logical Reasoning",
+            "Machine Learning Reasoning"
+        ],
+        "improvement_areas": []
+    },
+    "deterministic_career_scores": [
+        {
+            "rank": 1,
+            "career_id": "ui_ux",
+            "career_name": "ui_ux",
+            "score": 2,
+            "max_score": 2,
+            "percentage": 100.0
+        },
+        {
+            "rank": 1,
+            "career_id": "development",
+            "career_name": "development",
+            "score": 2,
+            "max_score": 2,
+            "percentage": 100.0
+        },
+        {
+            "rank": 1,
+            "career_id": "data",
+            "career_name": "data",
+            "score": 2,
+            "max_score": 2,
+            "percentage": 100.0
+        },
+        {
+            "rank": 1,
+            "career_id": "ai",
+            "career_name": "ai",
+            "score": 2,
+            "max_score": 2,
+            "percentage": 100.0
+        },
+        {
+            "rank": 1,
+            "career_id": "cyber",
+            "career_name": "cyber",
+            "score": 2,
+            "max_score": 2,
+            "percentage": 100.0
+        }
+    ]
+}

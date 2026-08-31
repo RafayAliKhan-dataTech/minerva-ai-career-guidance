@@ -1,0 +1,369 @@
+{
+    "assessment": {
+        "assessment_id": "minerva_career_discovery_v4",
+        "title": "Minerva Career Discovery Assessment",
+        "version": "4.0",
+        "journey": 1,
+        "mode": "exploring"
+    },
+    "source": {
+        "deterministic_engine": "exploring_scoring.py",
+        "deterministic_result": "exploring_result.json",
+        "interpretation_engine": "exploring_ai.py",
+        "interpretation_engine_version": "5.1",
+        "engine_type": "local_rule_based",
+        "external_api": false,
+        "openai_used": false,
+        "internet_required": false,
+        "source_of_truth": "deterministic_scoring_engine"
+    },
+    "deterministic_summary": {
+        "assessment_id": "minerva_career_discovery_v4",
+        "assessment_version": "4.0",
+        "total_questions": 10,
+        "answered_questions": 10,
+        "total_correct": 10,
+        "career_scores": [
+            {
+                "career": "ui_ux",
+                "career_name": "UI/UX Design",
+                "score": 2,
+                "max_score": 2,
+                "total_questions": 2,
+                "percentage": 100.0,
+                "level": "Strong",
+                "rank": 1
+            },
+            {
+                "career": "development",
+                "career_name": "Software Development",
+                "score": 2,
+                "max_score": 2,
+                "total_questions": 2,
+                "percentage": 100.0,
+                "level": "Strong",
+                "rank": 2
+            },
+            {
+                "career": "data",
+                "career_name": "Data & Analytics",
+                "score": 2,
+                "max_score": 2,
+                "total_questions": 2,
+                "percentage": 100.0,
+                "level": "Strong",
+                "rank": 3
+            },
+            {
+                "career": "ai",
+                "career_name": "AI & Machine Learning",
+                "score": 2,
+                "max_score": 2,
+                "total_questions": 2,
+                "percentage": 100.0,
+                "level": "Strong",
+                "rank": 4
+            },
+            {
+                "career": "cyber",
+                "career_name": "Cybersecurity",
+                "score": 2,
+                "max_score": 2,
+                "total_questions": 2,
+                "percentage": 100.0,
+                "level": "Strong",
+                "rank": 5
+            }
+        ],
+        "top_career": {
+            "career": "ui_ux",
+            "career_name": "UI/UX Design",
+            "score": 2,
+            "max_score": 2,
+            "total_questions": 2,
+            "percentage": 100.0,
+            "level": "Strong",
+            "rank": 1
+        },
+        "second_career": {
+            "career": "development",
+            "career_name": "Software Development",
+            "score": 2,
+            "max_score": 2,
+            "total_questions": 2,
+            "percentage": 100.0,
+            "level": "Strong",
+            "rank": 2
+        },
+        "dimensions": [
+            {
+                "dimension": "algorithmic_thinking",
+                "correct": 1,
+                "total": 1,
+                "percentage": 100.0,
+                "level": "Strong"
+            },
+            {
+                "dimension": "analytical_reasoning",
+                "correct": 2,
+                "total": 2,
+                "percentage": 100.0,
+                "level": "Strong"
+            },
+            {
+                "dimension": "analytical_thinking",
+                "correct": 2,
+                "total": 2,
+                "percentage": 100.0,
+                "level": "Strong"
+            },
+            {
+                "dimension": "generalization",
+                "correct": 1,
+                "total": 1,
+                "percentage": 100.0,
+                "level": "Strong"
+            },
+            {
+                "dimension": "logical_problem_solving",
+                "correct": 2,
+                "total": 2,
+                "percentage": 100.0,
+                "level": "Strong"
+            },
+            {
+                "dimension": "logical_reasoning",
+                "correct": 1,
+                "total": 1,
+                "percentage": 100.0,
+                "level": "Strong"
+            },
+            {
+                "dimension": "machine_learning_reasoning",
+                "correct": 2,
+                "total": 2,
+                "percentage": 100.0,
+                "level": "Strong"
+            },
+            {
+                "dimension": "prediction",
+                "correct": 1,
+                "total": 1,
+                "percentage": 100.0,
+                "level": "Strong"
+            },
+            {
+                "dimension": "risk_detection",
+                "correct": 2,
+                "total": 2,
+                "percentage": 100.0,
+                "level": "Strong"
+            },
+            {
+                "dimension": "security_risk_reasoning",
+                "correct": 2,
+                "total": 2,
+                "percentage": 100.0,
+                "level": "Strong"
+            },
+            {
+                "dimension": "usability",
+                "correct": 1,
+                "total": 1,
+                "percentage": 100.0,
+                "level": "Strong"
+            },
+            {
+                "dimension": "user_centered_design",
+                "correct": 2,
+                "total": 2,
+                "percentage": 100.0,
+                "level": "Strong"
+            },
+            {
+                "dimension": "user_research",
+                "correct": 1,
+                "total": 1,
+                "percentage": 100.0,
+                "level": "Strong"
+            }
+        ],
+        "strengths": [
+            {
+                "dimension": "algorithmic_thinking",
+                "percentage": 100.0,
+                "level": "Strong"
+            },
+            {
+                "dimension": "analytical_reasoning",
+                "percentage": 100.0,
+                "level": "Strong"
+            },
+            {
+                "dimension": "analytical_thinking",
+                "percentage": 100.0,
+                "level": "Strong"
+            },
+            {
+                "dimension": "generalization",
+                "percentage": 100.0,
+                "level": "Strong"
+            },
+            {
+                "dimension": "logical_problem_solving",
+                "percentage": 100.0,
+                "level": "Strong"
+            },
+            {
+                "dimension": "logical_reasoning",
+                "percentage": 100.0,
+                "level": "Strong"
+            },
+            {
+                "dimension": "machine_learning_reasoning",
+                "percentage": 100.0,
+                "level": "Strong"
+            },
+            {
+                "dimension": "prediction",
+                "percentage": 100.0,
+                "level": "Strong"
+            },
+            {
+                "dimension": "risk_detection",
+                "percentage": 100.0,
+                "level": "Strong"
+            },
+            {
+                "dimension": "security_risk_reasoning",
+                "percentage": 100.0,
+                "level": "Strong"
+            },
+            {
+                "dimension": "usability",
+                "percentage": 100.0,
+                "level": "Strong"
+            },
+            {
+                "dimension": "user_centered_design",
+                "percentage": 100.0,
+                "level": "Strong"
+            },
+            {
+                "dimension": "user_research",
+                "percentage": 100.0,
+                "level": "Strong"
+            }
+        ],
+        "improvement_areas": {
+            "dimensions": [],
+            "questions": []
+        },
+        "career_tie": {
+            "is_tie": true,
+            "complete_tie": true,
+            "highest_percentage": 100.0,
+            "tied_career_ids": [
+                "ui_ux",
+                "development",
+                "data",
+                "ai",
+                "cyber"
+            ],
+            "tied_careers": [
+                "UI/UX Design",
+                "Software Development",
+                "Data & Analytics",
+                "AI & Machine Learning",
+                "Cybersecurity"
+            ]
+        }
+    },
+    "ai_evaluation": {
+        "ai_insights": {
+            "overall": "You answered 10 of 10 questions correctly. Your career results are completely tied, so the assessment does not identify one career as uniquely stronger than the others. Use the recommended areas as equally promising directions and continue exploring them.",
+            "thinking_pattern": "Your results show particularly strong performance in algorithmic_thinking and analytical_reasoning. This suggests a consistent problem-solving profile that may support several analytical or technical career directions.",
+            "top_career_explanation": "UI/UX Design is one of the equally scored career areas. Because all careers have the same highest result, this assessment should not be interpreted as selecting this career over the others.",
+            "second_career_explanation": "Software Development is also equally scored with the other career areas. Treat it as an equally valid direction rather than a lower-ranked alternative."
+        },
+        "strengths": [
+            {
+                "dimension": "algorithmic_thinking",
+                "explanation": "algorithmic_thinking is a very strong area, with 100% performance. This is a clear positive signal in your current assessment profile."
+            },
+            {
+                "dimension": "analytical_reasoning",
+                "explanation": "analytical_reasoning is a very strong area, with 100% performance. This is a clear positive signal in your current assessment profile."
+            },
+            {
+                "dimension": "analytical_thinking",
+                "explanation": "analytical_thinking is a very strong area, with 100% performance. This is a clear positive signal in your current assessment profile."
+            },
+            {
+                "dimension": "generalization",
+                "explanation": "generalization is a very strong area, with 100% performance. This is a clear positive signal in your current assessment profile."
+            },
+            {
+                "dimension": "logical_problem_solving",
+                "explanation": "logical_problem_solving is a very strong area, with 100% performance. This is a clear positive signal in your current assessment profile."
+            },
+            {
+                "dimension": "logical_reasoning",
+                "explanation": "logical_reasoning is a very strong area, with 100% performance. This is a clear positive signal in your current assessment profile."
+            },
+            {
+                "dimension": "machine_learning_reasoning",
+                "explanation": "machine_learning_reasoning is a very strong area, with 100% performance. This is a clear positive signal in your current assessment profile."
+            },
+            {
+                "dimension": "prediction",
+                "explanation": "prediction is a very strong area, with 100% performance. This is a clear positive signal in your current assessment profile."
+            },
+            {
+                "dimension": "risk_detection",
+                "explanation": "risk_detection is a very strong area, with 100% performance. This is a clear positive signal in your current assessment profile."
+            },
+            {
+                "dimension": "security_risk_reasoning",
+                "explanation": "security_risk_reasoning is a very strong area, with 100% performance. This is a clear positive signal in your current assessment profile."
+            },
+            {
+                "dimension": "usability",
+                "explanation": "usability is a very strong area, with 100% performance. This is a clear positive signal in your current assessment profile."
+            },
+            {
+                "dimension": "user_centered_design",
+                "explanation": "user_centered_design is a very strong area, with 100% performance. This is a clear positive signal in your current assessment profile."
+            },
+            {
+                "dimension": "user_research",
+                "explanation": "user_research is a very strong area, with 100% performance. This is a clear positive signal in your current assessment profile."
+            }
+        ],
+        "improvement_areas": [],
+        "personalized_feedback": "Your results do not identify one uniquely dominant career, so avoid narrowing your options too early. Compare the equally scored career areas through small practical projects, courses, or real-world tasks before making a final decision.",
+        "recommended_domains": [
+            {
+                "career": "UI/UX Design",
+                "reason": "UI/UX Design is equally scored with the other career areas at 100%. It should be explored as one of several equally promising directions."
+            },
+            {
+                "career": "Software Development",
+                "reason": "Software Development is equally scored with the other career areas at 100%. It should be explored as one of several equally promising directions."
+            },
+            {
+                "career": "Data & Analytics",
+                "reason": "Data & Analytics is equally scored with the other career areas at 100%. It should be explored as one of several equally promising directions."
+            },
+            {
+                "career": "AI & Machine Learning",
+                "reason": "AI & Machine Learning is equally scored with the other career areas at 100%. It should be explored as one of several equally promising directions."
+            },
+            {
+                "career": "Cybersecurity",
+                "reason": "Cybersecurity is equally scored with the other career areas at 100%. It should be explored as one of several equally promising directions."
+            }
+        ],
+        "next_step": "Explore the equally scored career areas through one small practical project in each area, then compare which type of work feels most suitable."
+    }
+}

@@ -1,0 +1,1403 @@
+{
+  "career": null,
+  "goal": null,
+  "starting_level": "foundation",
+  "target_level": "advanced",
+  "learning_objectives": [
+    {
+      "skill": "algorithmic_thinking",
+      "priority": "high"
+    },
+    {
+      "skill": "logical_problem_solving",
+      "priority": "high"
+    },
+    {
+      "skill": "api_development",
+      "priority": "medium"
+    },
+    {
+      "skill": "debugging",
+      "priority": "medium"
+    }
+  ],
+  "phases": [
+    {
+      "phase": 1,
+      "title": "Logical Problem Solving Development",
+      "objectives": [
+        "Close the high priority gap in Logical Problem Solving"
+      ],
+      "resources": [
+        "dev_debug_001",
+        "dev_python_002",
+        "dev_python_001"
+      ]
+    },
+    {
+      "phase": 2,
+      "title": "Algorithmic Thinking Development",
+      "objectives": [
+        "Close the high priority gap in Algorithmic Thinking"
+      ],
+      "resources": [
+        "dev_algo_001"
+      ]
+    },
+    {
+      "phase": 3,
+      "title": "Logical Problem Solving Development",
+      "objectives": [
+        "Close the high priority gap in Logical Problem Solving"
+      ],
+      "resources": [
+        "development_practice_systematic_reasoning_across_programming_problems"
+      ]
+    },
+    {
+      "phase": 4,
+      "title": "Algorithmic Thinking Development",
+      "objectives": [
+        "Close the high priority gap in Algorithmic Thinking"
+      ],
+      "resources": [
+        "development_study_arrays_linked_lists_trees_graphs_and_common_data_structures"
+      ]
+    },
+    {
+      "phase": 5,
+      "title": "Logical Problem Solving Development",
+      "objectives": [
+        "Close the high priority gap in Logical Problem Solving"
+      ],
+      "resources": [
+        "dev_js_001"
+      ]
+    },
+    {
+      "phase": 6,
+      "title": "Algorithmic Thinking Development",
+      "objectives": [
+        "Close the high priority gap in Algorithmic Thinking"
+      ],
+      "resources": [
+        "development_practice_decomposition_and_algorithmic_problem_solving",
+        "development_advanced_algorithmic_thinking"
+      ]
+    },
+    {
+      "phase": 7,
+      "title": "Logical Problem Solving Development",
+      "objectives": [
+        "Close the high priority gap in Logical Problem Solving"
+      ],
+      "resources": [
+        "development_advanced_logical_problem_solving",
+        "dev_system_001",
+        "dev_git_002"
+      ]
+    },
+    {
+      "phase": 8,
+      "title": "Algorithmic Thinking Development",
+      "objectives": [
+        "Close the high priority gap in Algorithmic Thinking"
+      ],
+      "resources": [
+        "dev_project_002",
+        "development_create_a_github_repository_of_algorithm_solutions_with_explanations_and_tests"
+      ]
+    },
+    {
+      "phase": 9,
+      "title": "Logical Problem Solving Development",
+      "objectives": [
+        "Close the high priority gap in Logical Problem Solving"
+      ],
+      "resources": [
+        "development_skills_assessment_credential_focused_on_programming_problem_solving"
+      ]
+    },
+    {
+      "phase": 10,
+      "title": "Algorithmic Thinking Development",
+      "objectives": [
+        "Close the high priority gap in Algorithmic Thinking"
+      ],
+      "resources": [
+        "dev_cert_001"
+      ]
+    },
+    {
+      "phase": 11,
+      "title": "Api Development Development",
+      "objectives": [
+        "Close the medium priority gap in Api Development"
+      ],
+      "resources": [
+        "development_learn_http_requests_responses_headers_status_codes_and_methods"
+      ]
+    },
+    {
+      "phase": 12,
+      "title": "Debugging Development",
+      "objectives": [
+        "Close the medium priority gap in Debugging"
+      ],
+      "resources": [
+        "development_learn_browser_debugging_inspection_and_performance_workflows",
+        "development_debug_javascript_applications_using_browser_developer_tools"
+      ]
+    },
+    {
+      "phase": 13,
+      "title": "Api Development Development",
+      "objectives": [
+        "Close the medium priority gap in Api Development"
+      ],
+      "resources": [
+        "development_official_fastapi_tutorial_for_building_typed_python_apis",
+        "development_study_restful_api_concepts_http_methods_and_resource_oriented_design",
+        "dev_api_001",
+        "development_design_an_api_and_publish_clear_endpoint_documentation_and_examples",
+        "dev_api_002",
+        "dev_docker_002"
+      ]
+    },
+    {
+      "phase": 14,
+      "title": "Debugging Development",
+      "objectives": [
+        "Close the medium priority gap in Debugging"
+      ],
+      "resources": [
+        "development_solve_intentionally_broken_applications_and_document_root_causes_and_fixes"
+      ]
+    },
+    {
+      "phase": 15,
+      "title": "Api Development Development",
+      "objectives": [
+        "Close the medium priority gap in Api Development"
+      ],
+      "resources": [
+        "development_free_certification_curriculum_covering_backend_and_api_development"
+      ]
+    },
+    {
+      "phase": 16,
+      "title": "Job Readiness",
+      "objectives": [
+        "Move from skills to job applications"
+      ],
+      "resources": [
+        "development_backend_api_archetype_focused_on_http_apis_python_and_debugging",
+        "dev_job_002",
+        "dev_job_001",
+        "dev_job_003"
+      ]
+    }
+  ],
+  "certifications": [
+    "development_skills_assessment_credential_focused_on_programming_problem_solving",
+    "dev_cert_001",
+    "development_free_certification_curriculum_covering_backend_and_api_development"
+  ],
+  "job_preparation": [
+    "development_backend_api_archetype_focused_on_http_apis_python_and_debugging",
+    "dev_job_002",
+    "dev_job_001",
+    "dev_job_003"
+  ],
+  "recommended_jobs": [
+    "development_backend_api_archetype_focused_on_http_apis_python_and_debugging",
+    "dev_job_002",
+    "dev_job_001",
+    "dev_job_003"
+  ],
+  "timeline": {
+    "total_duration_weeks": 101,
+    "hours_per_week": 8.0,
+    "total_estimated_hours": 808,
+    "weeks": [
+      {
+        "week": 1,
+        "focus": [
+          "Logical Problem Solving"
+        ],
+        "resources": [
+          "dev_debug_001"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "Debugging Fundamentals started"
+      },
+      {
+        "week": 2,
+        "focus": [
+          "Logical Problem Solving"
+        ],
+        "resources": [
+          "dev_debug_001"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 3,
+        "focus": [
+          "Logical Problem Solving"
+        ],
+        "resources": [
+          "dev_debug_001",
+          "dev_python_002"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "Debugging Fundamentals completed; Python Beginner Practice started"
+      },
+      {
+        "week": 4,
+        "focus": [
+          "Logical Problem Solving"
+        ],
+        "resources": [
+          "dev_python_002"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 5,
+        "focus": [
+          "Logical Problem Solving"
+        ],
+        "resources": [
+          "dev_python_002"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 6,
+        "focus": [
+          "Logical Problem Solving"
+        ],
+        "resources": [
+          "dev_python_002"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "Python Beginner Practice completed"
+      },
+      {
+        "week": 7,
+        "focus": [
+          "Logical Problem Solving"
+        ],
+        "resources": [
+          "dev_python_001"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "Python Tutorial started"
+      },
+      {
+        "week": 8,
+        "focus": [
+          "Logical Problem Solving"
+        ],
+        "resources": [
+          "dev_python_001"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 9,
+        "focus": [
+          "Logical Problem Solving"
+        ],
+        "resources": [
+          "dev_python_001"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 10,
+        "focus": [
+          "Logical Problem Solving",
+          "Algorithmic Thinking"
+        ],
+        "resources": [
+          "dev_python_001",
+          "dev_algo_001"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "Python Tutorial completed; Algorithms and Data Structures started"
+      },
+      {
+        "week": 11,
+        "focus": [
+          "Algorithmic Thinking"
+        ],
+        "resources": [
+          "dev_algo_001"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 12,
+        "focus": [
+          "Algorithmic Thinking"
+        ],
+        "resources": [
+          "dev_algo_001"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 13,
+        "focus": [
+          "Algorithmic Thinking"
+        ],
+        "resources": [
+          "dev_algo_001"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 14,
+        "focus": [
+          "Algorithmic Thinking"
+        ],
+        "resources": [
+          "dev_algo_001"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 15,
+        "focus": [
+          "Algorithmic Thinking"
+        ],
+        "resources": [
+          "dev_algo_001"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 16,
+        "focus": [
+          "Algorithmic Thinking",
+          "Logical Problem Solving"
+        ],
+        "resources": [
+          "dev_algo_001",
+          "development_practice_systematic_reasoning_across_programming_problems"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "Algorithms and Data Structures completed; Computational Problem Solving started"
+      },
+      {
+        "week": 17,
+        "focus": [
+          "Logical Problem Solving"
+        ],
+        "resources": [
+          "development_practice_systematic_reasoning_across_programming_problems"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 18,
+        "focus": [
+          "Logical Problem Solving"
+        ],
+        "resources": [
+          "development_practice_systematic_reasoning_across_programming_problems"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 19,
+        "focus": [
+          "Logical Problem Solving"
+        ],
+        "resources": [
+          "development_practice_systematic_reasoning_across_programming_problems"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 20,
+        "focus": [
+          "Logical Problem Solving",
+          "Algorithmic Thinking"
+        ],
+        "resources": [
+          "development_practice_systematic_reasoning_across_programming_problems",
+          "development_study_arrays_linked_lists_trees_graphs_and_common_data_structures"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "Computational Problem Solving completed; Data Structures started"
+      },
+      {
+        "week": 21,
+        "focus": [
+          "Algorithmic Thinking"
+        ],
+        "resources": [
+          "development_study_arrays_linked_lists_trees_graphs_and_common_data_structures"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 22,
+        "focus": [
+          "Algorithmic Thinking"
+        ],
+        "resources": [
+          "development_study_arrays_linked_lists_trees_graphs_and_common_data_structures"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 23,
+        "focus": [
+          "Algorithmic Thinking"
+        ],
+        "resources": [
+          "development_study_arrays_linked_lists_trees_graphs_and_common_data_structures"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 24,
+        "focus": [
+          "Algorithmic Thinking"
+        ],
+        "resources": [
+          "development_study_arrays_linked_lists_trees_graphs_and_common_data_structures"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 25,
+        "focus": [
+          "Algorithmic Thinking",
+          "Logical Problem Solving"
+        ],
+        "resources": [
+          "development_study_arrays_linked_lists_trees_graphs_and_common_data_structures",
+          "dev_js_001"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "Data Structures completed; JavaScript Guide started"
+      },
+      {
+        "week": 26,
+        "focus": [
+          "Logical Problem Solving"
+        ],
+        "resources": [
+          "dev_js_001"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 27,
+        "focus": [
+          "Logical Problem Solving"
+        ],
+        "resources": [
+          "dev_js_001"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 28,
+        "focus": [
+          "Logical Problem Solving"
+        ],
+        "resources": [
+          "dev_js_001"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 29,
+        "focus": [
+          "Logical Problem Solving",
+          "Algorithmic Thinking"
+        ],
+        "resources": [
+          "dev_js_001",
+          "development_practice_decomposition_and_algorithmic_problem_solving"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "JavaScript Guide completed; Problem Solving with Algorithms started"
+      },
+      {
+        "week": 30,
+        "focus": [
+          "Algorithmic Thinking"
+        ],
+        "resources": [
+          "development_practice_decomposition_and_algorithmic_problem_solving"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 31,
+        "focus": [
+          "Algorithmic Thinking"
+        ],
+        "resources": [
+          "development_practice_decomposition_and_algorithmic_problem_solving"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 32,
+        "focus": [
+          "Algorithmic Thinking"
+        ],
+        "resources": [
+          "development_practice_decomposition_and_algorithmic_problem_solving"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 33,
+        "focus": [
+          "Algorithmic Thinking"
+        ],
+        "resources": [
+          "development_practice_decomposition_and_algorithmic_problem_solving",
+          "development_advanced_algorithmic_thinking"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "Problem Solving with Algorithms completed; Advanced Algorithms Practice started"
+      },
+      {
+        "week": 34,
+        "focus": [
+          "Algorithmic Thinking"
+        ],
+        "resources": [
+          "development_advanced_algorithmic_thinking"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 35,
+        "focus": [
+          "Algorithmic Thinking"
+        ],
+        "resources": [
+          "development_advanced_algorithmic_thinking"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 36,
+        "focus": [
+          "Algorithmic Thinking"
+        ],
+        "resources": [
+          "development_advanced_algorithmic_thinking"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 37,
+        "focus": [
+          "Algorithmic Thinking"
+        ],
+        "resources": [
+          "development_advanced_algorithmic_thinking"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 38,
+        "focus": [
+          "Algorithmic Thinking"
+        ],
+        "resources": [
+          "development_advanced_algorithmic_thinking"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 39,
+        "focus": [
+          "Algorithmic Thinking",
+          "Logical Problem Solving"
+        ],
+        "resources": [
+          "development_advanced_algorithmic_thinking",
+          "development_advanced_logical_problem_solving"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "Advanced Algorithms Practice completed; Advanced Problem Solving Practice started"
+      },
+      {
+        "week": 40,
+        "focus": [
+          "Logical Problem Solving"
+        ],
+        "resources": [
+          "development_advanced_logical_problem_solving"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 41,
+        "focus": [
+          "Logical Problem Solving"
+        ],
+        "resources": [
+          "development_advanced_logical_problem_solving"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 42,
+        "focus": [
+          "Logical Problem Solving"
+        ],
+        "resources": [
+          "development_advanced_logical_problem_solving"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 43,
+        "focus": [
+          "Logical Problem Solving"
+        ],
+        "resources": [
+          "development_advanced_logical_problem_solving"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 44,
+        "focus": [
+          "Logical Problem Solving"
+        ],
+        "resources": [
+          "development_advanced_logical_problem_solving",
+          "dev_system_001"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "Advanced Problem Solving Practice completed; System Design Primer started"
+      },
+      {
+        "week": 45,
+        "focus": [
+          "Logical Problem Solving"
+        ],
+        "resources": [
+          "dev_system_001"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 46,
+        "focus": [
+          "Logical Problem Solving"
+        ],
+        "resources": [
+          "dev_system_001"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 47,
+        "focus": [
+          "Logical Problem Solving"
+        ],
+        "resources": [
+          "dev_system_001"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 48,
+        "focus": [
+          "Logical Problem Solving"
+        ],
+        "resources": [
+          "dev_system_001"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 49,
+        "focus": [
+          "Logical Problem Solving"
+        ],
+        "resources": [
+          "dev_system_001"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 50,
+        "focus": [
+          "Logical Problem Solving"
+        ],
+        "resources": [
+          "dev_system_001",
+          "dev_git_002"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "System Design Primer completed; Git Collaboration Portfolio started"
+      },
+      {
+        "week": 51,
+        "focus": [
+          "Logical Problem Solving"
+        ],
+        "resources": [
+          "dev_git_002"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "Git Collaboration Portfolio completed"
+      },
+      {
+        "week": 52,
+        "focus": [
+          "Algorithmic Thinking"
+        ],
+        "resources": [
+          "dev_project_002"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "Algorithm Practice Portfolio started"
+      },
+      {
+        "week": 53,
+        "focus": [
+          "Algorithmic Thinking"
+        ],
+        "resources": [
+          "dev_project_002"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 54,
+        "focus": [
+          "Algorithmic Thinking"
+        ],
+        "resources": [
+          "dev_project_002"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 55,
+        "focus": [
+          "Algorithmic Thinking"
+        ],
+        "resources": [
+          "dev_project_002"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 56,
+        "focus": [
+          "Algorithmic Thinking"
+        ],
+        "resources": [
+          "dev_project_002",
+          "development_create_a_github_repository_of_algorithm_solutions_with_explanations_and_tests"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "Algorithm Practice Portfolio completed; Algorithms Repository started"
+      },
+      {
+        "week": 57,
+        "focus": [
+          "Algorithmic Thinking"
+        ],
+        "resources": [
+          "development_create_a_github_repository_of_algorithm_solutions_with_explanations_and_tests"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 58,
+        "focus": [
+          "Algorithmic Thinking"
+        ],
+        "resources": [
+          "development_create_a_github_repository_of_algorithm_solutions_with_explanations_and_tests"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 59,
+        "focus": [
+          "Algorithmic Thinking"
+        ],
+        "resources": [
+          "development_create_a_github_repository_of_algorithm_solutions_with_explanations_and_tests"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 60,
+        "focus": [
+          "Algorithmic Thinking",
+          "Logical Problem Solving"
+        ],
+        "resources": [
+          "development_create_a_github_repository_of_algorithm_solutions_with_explanations_and_tests",
+          "development_skills_assessment_credential_focused_on_programming_problem_solving",
+          "dev_cert_001"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "Algorithms Repository completed; HackerRank Problem Solving Certificate started; HackerRank Problem Solving Certificate completed; freeCodeCamp JavaScript Algorithms and Data Structures started"
+      },
+      {
+        "week": 61,
+        "focus": [
+          "Algorithmic Thinking"
+        ],
+        "resources": [
+          "dev_cert_001"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 62,
+        "focus": [
+          "Algorithmic Thinking"
+        ],
+        "resources": [
+          "dev_cert_001"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 63,
+        "focus": [
+          "Algorithmic Thinking"
+        ],
+        "resources": [
+          "dev_cert_001"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 64,
+        "focus": [
+          "Algorithmic Thinking"
+        ],
+        "resources": [
+          "dev_cert_001"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 65,
+        "focus": [
+          "Algorithmic Thinking"
+        ],
+        "resources": [
+          "dev_cert_001"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 66,
+        "focus": [
+          "Algorithmic Thinking",
+          "Api Development"
+        ],
+        "resources": [
+          "dev_cert_001",
+          "development_learn_http_requests_responses_headers_status_codes_and_methods"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "freeCodeCamp JavaScript Algorithms and Data Structures completed; HTTP Fundamentals started"
+      },
+      {
+        "week": 67,
+        "focus": [
+          "Api Development"
+        ],
+        "resources": [
+          "development_learn_http_requests_responses_headers_status_codes_and_methods"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 68,
+        "focus": [
+          "Api Development",
+          "Debugging"
+        ],
+        "resources": [
+          "development_learn_http_requests_responses_headers_status_codes_and_methods",
+          "development_learn_browser_debugging_inspection_and_performance_workflows"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "HTTP Fundamentals completed; Chrome DevTools started"
+      },
+      {
+        "week": 69,
+        "focus": [
+          "Debugging"
+        ],
+        "resources": [
+          "development_learn_browser_debugging_inspection_and_performance_workflows"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 70,
+        "focus": [
+          "Debugging"
+        ],
+        "resources": [
+          "development_learn_browser_debugging_inspection_and_performance_workflows",
+          "development_debug_javascript_applications_using_browser_developer_tools"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "Chrome DevTools completed; Debugging JavaScript started"
+      },
+      {
+        "week": 71,
+        "focus": [
+          "Debugging",
+          "Api Development"
+        ],
+        "resources": [
+          "development_debug_javascript_applications_using_browser_developer_tools",
+          "development_official_fastapi_tutorial_for_building_typed_python_apis"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "Debugging JavaScript completed; FastAPI Tutorial started"
+      },
+      {
+        "week": 72,
+        "focus": [
+          "Api Development"
+        ],
+        "resources": [
+          "development_official_fastapi_tutorial_for_building_typed_python_apis"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 73,
+        "focus": [
+          "Api Development"
+        ],
+        "resources": [
+          "development_official_fastapi_tutorial_for_building_typed_python_apis"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 74,
+        "focus": [
+          "Api Development"
+        ],
+        "resources": [
+          "development_official_fastapi_tutorial_for_building_typed_python_apis",
+          "development_study_restful_api_concepts_http_methods_and_resource_oriented_design"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "FastAPI Tutorial completed; REST API Design started"
+      },
+      {
+        "week": 75,
+        "focus": [
+          "Api Development"
+        ],
+        "resources": [
+          "development_study_restful_api_concepts_http_methods_and_resource_oriented_design"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 76,
+        "focus": [
+          "Api Development"
+        ],
+        "resources": [
+          "development_study_restful_api_concepts_http_methods_and_resource_oriented_design"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 77,
+        "focus": [
+          "Api Development"
+        ],
+        "resources": [
+          "development_study_restful_api_concepts_http_methods_and_resource_oriented_design",
+          "dev_api_001"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "REST API Design completed; REST API Fundamentals started"
+      },
+      {
+        "week": 78,
+        "focus": [
+          "Api Development"
+        ],
+        "resources": [
+          "dev_api_001"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 79,
+        "focus": [
+          "Api Development"
+        ],
+        "resources": [
+          "dev_api_001",
+          "development_design_an_api_and_publish_clear_endpoint_documentation_and_examples"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "REST API Fundamentals completed; API Documentation Project started"
+      },
+      {
+        "week": 80,
+        "focus": [
+          "Api Development"
+        ],
+        "resources": [
+          "development_design_an_api_and_publish_clear_endpoint_documentation_and_examples"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 81,
+        "focus": [
+          "Api Development"
+        ],
+        "resources": [
+          "development_design_an_api_and_publish_clear_endpoint_documentation_and_examples"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 82,
+        "focus": [
+          "Api Development"
+        ],
+        "resources": [
+          "development_design_an_api_and_publish_clear_endpoint_documentation_and_examples",
+          "dev_api_002"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "API Documentation Project completed; CRUD REST API started"
+      },
+      {
+        "week": 83,
+        "focus": [
+          "Api Development"
+        ],
+        "resources": [
+          "dev_api_002"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 84,
+        "focus": [
+          "Api Development"
+        ],
+        "resources": [
+          "dev_api_002"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 85,
+        "focus": [
+          "Api Development"
+        ],
+        "resources": [
+          "dev_api_002"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 86,
+        "focus": [
+          "Api Development"
+        ],
+        "resources": [
+          "dev_api_002",
+          "dev_docker_002"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "CRUD REST API completed; Containerize an API started"
+      },
+      {
+        "week": 87,
+        "focus": [
+          "Api Development"
+        ],
+        "resources": [
+          "dev_docker_002"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "Containerize an API completed"
+      },
+      {
+        "week": 88,
+        "focus": [
+          "Debugging"
+        ],
+        "resources": [
+          "development_solve_intentionally_broken_applications_and_document_root_causes_and_fixes"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "Debugging Challenge Set started"
+      },
+      {
+        "week": 89,
+        "focus": [
+          "Debugging"
+        ],
+        "resources": [
+          "development_solve_intentionally_broken_applications_and_document_root_causes_and_fixes"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 90,
+        "focus": [
+          "Debugging"
+        ],
+        "resources": [
+          "development_solve_intentionally_broken_applications_and_document_root_causes_and_fixes"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 91,
+        "focus": [
+          "Debugging",
+          "Api Development"
+        ],
+        "resources": [
+          "development_solve_intentionally_broken_applications_and_document_root_causes_and_fixes",
+          "development_free_certification_curriculum_covering_backend_and_api_development"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "Debugging Challenge Set completed; freeCodeCamp Back End Development and APIs started"
+      },
+      {
+        "week": 92,
+        "focus": [
+          "Api Development"
+        ],
+        "resources": [
+          "development_free_certification_curriculum_covering_backend_and_api_development"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 93,
+        "focus": [
+          "Api Development"
+        ],
+        "resources": [
+          "development_free_certification_curriculum_covering_backend_and_api_development"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 94,
+        "focus": [
+          "Api Development"
+        ],
+        "resources": [
+          "development_free_certification_curriculum_covering_backend_and_api_development"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 95,
+        "focus": [
+          "Api Development"
+        ],
+        "resources": [
+          "development_free_certification_curriculum_covering_backend_and_api_development"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 96,
+        "focus": [
+          "Api Development"
+        ],
+        "resources": [
+          "development_free_certification_curriculum_covering_backend_and_api_development"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 97,
+        "focus": [
+          "Api Development"
+        ],
+        "resources": [
+          "development_free_certification_curriculum_covering_backend_and_api_development"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "In progress"
+      },
+      {
+        "week": 98,
+        "focus": [
+          "Api Development",
+          "Job Readiness"
+        ],
+        "resources": [
+          "development_free_certification_curriculum_covering_backend_and_api_development",
+          "development_backend_api_archetype_focused_on_http_apis_python_and_debugging"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "freeCodeCamp Back End Development and APIs completed; API Developer allocated (duration unknown)"
+      },
+      {
+        "week": 99,
+        "focus": [
+          "Job Readiness"
+        ],
+        "resources": [
+          "dev_job_002"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "Backend Developer allocated (duration unknown)"
+      },
+      {
+        "week": 100,
+        "focus": [
+          "Job Readiness"
+        ],
+        "resources": [
+          "dev_job_001"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "Junior Software Developer allocated (duration unknown)"
+      },
+      {
+        "week": 101,
+        "focus": [
+          "Job Readiness"
+        ],
+        "resources": [
+          "dev_job_003"
+        ],
+        "estimated_hours": 8.0,
+        "milestone": "Software Engineer allocated (duration unknown)"
+      }
+    ]
+  },
+  "meta": {
+    "plan_source": "deterministic_fallback",
+    "timeline_source": "deterministic_fallback",
+    "plan_fallback_reason": "Groq API error 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m16d9srsekk8867ar8fd7wcb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6010, Requested 6454. Please try again in 33.48s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n",
+    "timeline_fallback_reason": "Groq API error 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m16d9srsekk8867ar8fd7wcb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6298, Requested 6424. Please try again in 35.415s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n",
+    "engine_mode": "groq_with_module_fallbacks",
+    "validation": {
+      "is_valid": true,
+      "errors": [],
+      "warnings": [
+        {
+          "code": "roadmap_missing_career",
+          "severity": "warning",
+          "message": "roadmap['career'] is None, so career-appropriateness of resources could not be checked.",
+          "location": "career"
+        },
+        {
+          "code": "level_regression_across_phases",
+          "severity": "warning",
+          "message": "Average resource level drops from 3.00 in phase index 7 to 2.00 in phase index 8. Phases are usually expected to hold steady or increase in difficulty as the learner progresses.",
+          "location": "phases[8]"
+        },
+        {
+          "code": "level_regression_across_phases",
+          "severity": "warning",
+          "message": "Average resource level drops from 3.00 in phase index 9 to 2.00 in phase index 10. Phases are usually expected to hold steady or increase in difficulty as the learner progresses.",
+          "location": "phases[10]"
+        }
+      ]
+    }
+  }
+}
